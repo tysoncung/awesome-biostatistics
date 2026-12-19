@@ -141,6 +141,7 @@ Tools for study planning and power calculations.
 - [samplesize](https://CRAN.R-project.org/package=samplesize) - Sample size calculation for various study designs.
 - [G*Power](https://www.psychologie.hhu.de/arbeitsgruppen/allgemeine-psychologie-und-arbeitspsychologie/gpower) - Free power analysis program with graphical interface.
 - [GLIMMPSE](https://glimmpse.samplesizeshop.org/) - Online tool for power and sample size for general linear multivariate models.
+- [OpiCalc Research Sample Size Calculator](https://www.opicalc.com/research/tools/sample-size-calculator) - Free browser calculator for one- and two-group means or proportions, with allocation and attrition inputs. Uses normal approximations.
 
 ## Causal Inference
 
